@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MARCO COFFEE & PIZZA — Кофейня • Пиццерия • Пекарня | Бишкек</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FAF7F2',
+            cream: '#F2ECE1',
+            espresso: '#241712',
+            terracotta: '#B8332A',
+            olive: '#3A4D39',
+            ink: '#171311',
+            stonewarm: '#E5DDD0',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #171311;
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .glass-nav {
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="selection:bg-terracotta selection:text-white pb-24 md:pb-10">
+
+  <!-- Верхняя плашка -->
+  <div class="bg-espresso text-cream text-[11px] tracking-wider uppercase py-2 px-4 text-center">
+    Бишкек • Кожобергенова 170а • Ежедневно 08:30 – 22:00 • @marco____coffee
+  </div>
+
+  <!-- Навигация -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-stonewarm">
+    <div class="max-w-6xl mx-auto px-5 h-16 md:h-20 flex items-center justify-between">
+      <a href="#" class="flex flex-col leading-none">
+        <span class="font-editorial text-2xl md:text-3xl font-bold tracking-[0.14em] text-terracotta">MARCO</span>
+        <span class="text-[9px] md:text-[10px] tracking-[0.22em] text-espresso/80 uppercase mt-1">Coffee • Pizza • Bakery</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-xs uppercase tracking-[0.15em] text-ink/80">
+        <a href="#menu" class="hover:text-terracotta transition">Меню</a>
+        <a href="#atmosphere" class="hover:text-terracotta transition">Атмосфера</a>
+        <a href="#location" class="hover:text-terracotta transition">Адрес и 2GIS</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://2gis.kg/bishkek/geo/70000001100674704/74.570054,42.803281" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center px-4 py-2.5 border border-espresso text-espresso text-xs uppercase tracking-[0.14em] hover:bg-espresso hover:text-cream transition">
+          2GIS
+        </a>
+        <a href="#order-bar" class="inline-flex items-center px-4 py-2.5 bg-terracotta text-white text-xs uppercase tracking-[0.14em] font-semibold hover:bg-red-800 transition">
+          Заказ (<span id="top-cart-count">0</span>)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-cream border-b border-stonewarm">
+    <div class="max-w-6xl mx-auto px-5 py-10 md:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6 space-y-5 order-2 lg:order-1">
+        <div class="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-terracotta font-semibold">
+          <span class="w-7 h-[1px] bg-terracotta"></span>
+          <span>Authentic Italian Pizza & Cozy Coffee</span>
+        </div>
+
+        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-medium leading-[1.06] text-espresso">
+          Свежее тесто каждый день, кофе и пицца в Бишкеке
+        </h1>
+
+        <p class="text-sm sm:text-base text-ink/80 leading-relaxed max-w-lg font-light">
+          Уютная кофейня и пиццерия на Кожобергенова 170а: неаполитанская пицца, классический и итальянский кофе, айс-напитки, панини, салаты, круассаны и десерты.
+        </p>
+
+        <div class="pt-1 flex flex-col sm:flex-row gap-3">
+          <a href="#menu" class="px-7 py-4 bg-espresso text-cream text-xs uppercase tracking-[0.18em] text-center hover:bg-ink transition">
+            Смотреть меню
+          </a>
+          <a href="https://2gis.kg/bishkek/geo/70000001100674704/74.570054,42.803281" target="_blank" rel="noopener noreferrer" class="px-7 py-4 border border-espresso/30 text-espresso text-xs uppercase tracking-[0.18em] text-center hover:border-espresso transition">
+            Мы на 2GIS →
+          </a>
+        </div>
+
+        <div class="pt-4 grid grid-cols-3 gap-4 border-t border-stonewarm text-xs">
+          <div>
+            <div class="font-editorial text-2xl font-bold text-espresso">08:30–22:00</div>
+            <div class="text-ink/70 mt-0.5">Каждый день</div>
+          </div>
+          <div>
+            <div class="font-editorial text-2xl font-bold text-espresso">170а</div>
+            <div class="text-ink/70 mt-0.5">ул. Кожобергенова</div>
+          </div>
+          <div>
+            <div class="font-editorial text-2xl font-bold text-espresso">4.0K+</div>
+            <div class="text-ink/70 mt-0.5">Подписчиков в IG</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 order-1 lg:order-2">
+        <div class="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-xl border border-stonewarm">
+          <img
+            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=85"
+            alt="Итальянская пицца и кофе в MARCO"
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-espresso/70 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 bg-paper/95 backdrop-blur px-4 py-3 rounded-xl flex items-center justify-between">
+            <div>
+              <div class="text-[10px] uppercase tracking-[0.2em] text-terracotta font-semibold">MARCO COFFEE</div>
+              <div class="font-editorial text-lg text-espresso">Соберите заказ и отправьте в WhatsApp</div>
+            </div>
+            <a href="https://wa.me/996704408085" target="_blank" rel="noopener noreferrer" class="text-espresso font-bold text-lg">→</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Меню с фильтрацией и выбором -->
+  <section id="menu" class="py-14 md:py-20 max-w-6xl mx-auto px-5">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+      <div>
+        <div class="text-[11px] uppercase tracking-[0.24em] text-terracotta font-semibold mb-1.5">Актуальное меню</div>
+        <h2 class="font-editorial text-3xl sm:text-5xl text-espresso">Кофе, пицца и десерты</h2>
+      </div>
+      <p class="text-xs text-ink/75 max-w-sm">
+        Нажмите «Добавить», чтобы собрать предзаказ или уточнить наличие позиций в WhatsApp.
+      </p>
+    </div>
+
+    <!-- Вкладки категорий -->
+    <div id="menu-tabs" class="flex gap-2 overflow-x-auto no-scrollbar pb-3 mb-8">
+      <button type="button" data-cat="all" class="m-tab px-4 py-2.5 text-xs uppercase tracking-[0.14em] bg-terracotta text-white font-semibold transition whitespace-nowrap">Всё меню</button>
+      <button type="button" data-cat="pizza" class="m-tab px-4 py-2.5 text-xs uppercase tracking-[0.14em] bg-cream text-ink border border-stonewarm hover:border-espresso transition whitespace-nowrap">Pizza</button>
+      <button type="button" data-cat="coffee" class="m-tab px-4 py-2.5 text-xs uppercase tracking-[0.14em] bg-cream text-ink border border-stonewarm hover:border-espresso transition whitespace-nowrap">Coffee & Tea</button>
+      <button type="button" data-cat="food" class="m-tab px-4 py-2.5 text-xs uppercase tracking-[0.14em] bg-cream text-ink border border-stonewarm hover:border-espresso transition whitespace-nowrap">Салаты и Панини</button>
+      <button type="button" data-cat="desserts" class="m-tab px-4 py-2.5 text-xs uppercase tracking-[0.14em] bg-cream text-ink border border-stonewarm hover:border-espresso transition whitespace-nowrap">Десерты и напитки</button>
+    </div>
+
+    <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+  </section>
+
+  <!-- Атмосфера -->
+  <section id="atmosphere" class="py-14 md:py-20 bg-cream border-y border-stonewarm">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center max-w-xl mx-auto mb-10">
+        <div class="text-[11px] uppercase tracking-[0.24em] text-terracotta font-semibold mb-1.5">Кофейня и пекарня</div>
+        <h2 class="font-editorial text-3xl sm:text-5xl text-espresso">Уют в MARCO</h2>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-5">
+        <div class="aspect-[4/3] overflow-hidden bg-stonewarm border border-stonewarm">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Кофе" class="w-full h-full object-cover" />
+        </div>
+        <div class="aspect-[4/3] overflow-hidden bg-stonewarm border border-stonewarm">
+          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80" alt="Пицца Маргарита" class="w-full h-full object-cover" />
+        </div>
+        <div class="aspect-[4/3] overflow-hidden bg-stonewarm border border-stonewarm">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Выпечка и круассаны" class="w-full h-full object-cover" />
+        </div>
+        <div class="aspect-[4/3] overflow-hidden bg-stonewarm border border-stonewarm">
+          <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea60789?auto=format&fit=crop&w=800&q=80" alt="Тирамису и десерты" class="w-full h-full object-cover" />
+        </div>
+        <div class="aspect-[4/3] overflow-hidden bg-stonewarm border border-stonewarm">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Интерьер кофейни" class="w-full h-full object-cover" />
+        </div>
+        <div class="aspect-[4/3] overflow-hidden bg-stonewarm border border-stonewarm">
+          <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80" alt="Панини и закуски" class="w-full h-full object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Локация 2GIS и контакты -->
+  <section id="location" class="py-14 md:py-20 max-w-6xl mx-auto px-5">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-6 space-y-4">
+        <div class="text-[11px] uppercase tracking-[0.24em] text-terracotta font-semibold">Как нас найти</div>
+        <h2 class="font-editorial text-3xl sm:text-5xl text-espresso">MARCO в Бишкеке</h2>
+        <p class="text-sm text-ink/80 font-light leading-relaxed">
+          Ждём вас на завтрак, обед или вечерний кофе с пиццей. Откройте точку в 2GIS для построения маршрута или напишите нам напрямую в WhatsApp.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2 text-sm">
+          <div class="p-4 bg-cream border border-stonewarm">
+            <div class="text-[10px] uppercase tracking-[0.2em] text-terracotta font-semibold">Адрес</div>
+            <div class="font-medium text-espresso mt-1">ул. Кожобергенова 170а</div>
+            <div class="text-xs text-ink/70 mt-0.5">Ежедневно: 08:30 – 22:00</div>
+            <a href="https://2gis.kg/bishkek/geo/70000001100674704/74.570054,42.803281" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 mt-3 px-4 py-2 bg-espresso text-cream text-xs uppercase tracking-[0.14em] hover:bg-ink transition">
+              <span>Открыть в 2GIS</span>
+              <span>↗</span>
+            </a>
+          </div>
+
+          <div class="p-4 bg-cream border border-stonewarm">
+            <div class="text-[10px] uppercase tracking-[0.2em] text-terracotta font-semibold">Связь и Instagram</div>
+            <a href="https://wa.me/996704408085" target="_blank" rel="noopener noreferrer" class="block text-emerald-800 font-semibold mt-1 hover:underline">
+              WhatsApp: +996 704 408 085 →
+            </a>
+            <a href="https://instagram.com/marco____coffee" target="_blank" rel="noopener noreferrer" class="block text-espresso font-medium mt-1.5 hover:underline">
+              Instagram: @marco____coffee →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Форма заказа / предзаказа -->
+      <div id="order-bar" class="lg:col-span-6 bg-cream border border-stonewarm p-6 sm:p-8">
+        <div class="text-[11px] uppercase tracking-[0.2em] text-terracotta font-semibold mb-1">Предзаказ в WhatsApp</div>
+        <h3 class="font-editorial text-2xl sm:text-3xl text-espresso mb-4">Ваш заказ</h3>
+
+        <div id="cart-items" class="space-y-2 mb-4 max-h-56 overflow-y-auto text-xs">
+          <div class="text-ink/60 italic py-3">Пока ничего не выбрано — добавьте позиции из меню выше.</div>
+        </div>
+
+        <div class="flex items-center justify-between py-3 border-y border-stonewarm mb-4">
+          <span class="text-xs uppercase tracking-wider text-ink/70">Примерная сумма</span>
+          <span id="cart-total" class="text-xl font-bold text-espresso">0 сом</span>
+        </div>
+
+        <div class="space-y-3">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input id="order-name" type="text" placeholder="Ваше имя" class="w-full px-3.5 py-2.5 bg-white border border-stonewarm text-xs focus:outline-none focus:border-espresso" />
+            <select id="order-type" class="w-full px-3.5 py-2.5 bg-white border border-stonewarm text-xs focus:outline-none focus:border-espresso">
+              <option value="С собой / Заберу в кофейне">С собой / Заберу в кофейне</option>
+              <option value="Столик в кофейне">Столик в кофейне</option>
+              <option value="Доставка (уточнить в WhatsApp)">Доставка (уточнить в WhatsApp)</option>
+            </select>
+          </div>
+          <button type="button" onclick="sendOrderWhatsApp()" class="w-full py-3.5 bg-emerald-700 hover:bg-emerald-800 text-white text-xs uppercase tracking-[0.18em] font-semibold transition">
+            Отправить заказ в WhatsApp →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Нижняя панель для мобильных -->
+  <div class="fixed bottom-0 inset-x-0 bg-paper/95 backdrop-blur border-t border-stonewarm px-4 py-2.5 z-40">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-3">
+      <div>
+        <div class="text-[11px] text-ink/65">Позиций: <span id="bar-count" class="font-bold text-espresso">0</span></div>
+        <div id="bar-total" class="text-base font-extrabold text-terracotta">0 сом</div>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="https://2gis.kg/bishkek/geo/70000001100674704/74.570054,42.803281" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 bg-cream border border-stonewarm text-espresso text-xs font-semibold">
+          2GIS
+        </a>
+        <button type="button" onclick="sendOrderWhatsApp()" class="px-4 py-2.5 bg-emerald-700 text-white text-xs font-semibold">
+          WhatsApp →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-espresso text-cream/75 py-8 px-5 text-xs">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div>
+        <span class="font-editorial text-xl tracking-[0.14em] text-white">MARCO</span>
+        <span class="ml-2 text-[10px] uppercase tracking-[0.18em] text-cream/60">Кожобергенова 170а • Бишкек</span>
+      </div>
+      <div class="text-[11px]">
+        <a href="https://2gis.kg/bishkek/geo/70000001100674704/74.570054,42.803281" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">2GIS</a>
+        <span class="mx-1.5">•</span>
+        <span>+996 704 408 085</span>
+        <span class="mx-1.5">•</span>
+        <span>@marco____coffee</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const MARCO_WA = "996704408085";
+
+    const menuItems = [
+      // Pizza
+      { id: 1, cat: "pizza", name: "Маргарита", desc: "Помидоры в собственном соку, сыр моцарелла, оливковое масло, орегано, базилик", price: 800 },
+      { id: 2, cat: "pizza", name: "Пепперони", desc: "Помидоры в собственном соку, сыр моцарелла, копчёная колбаса, орегано, оливковое масло", price: 900 },
+      { id: 3, cat: "pizza", name: "Болоньезе", desc: "Говяжий фарш, чёрный перец, помидоры в собственном соку, сыр моцарелла, молотый чёрный перец, оливковое масло", price: 950 },
+      { id: 4, cat: "pizza", name: "С грибами", desc: "Помидоры в собственном соку, сыр моцарелла, оливковое масло, орегано, грибы", price: 900 },
+      { id: 5, cat: "pizza", name: "Тунец и лук", desc: "Помидоры в собственном соку, сыр моцарелла, оливковое масло, тунец, красный лук", price: 950 },
+      { id: 6, cat: "pizza", name: "Песто", desc: "Соус песто, сыр моцарелла, оливковое масло, сыр пармезан", price: 900 },
+      { id: 7, cat: "pizza", name: "4 сыра", desc: "Соус томатный, сыр моцарелла, сыр эмменталь, сыр горгонзола, сыр пармезан", price: 1100 },
+      { id: 8, cat: "pizza", name: "Вителло", desc: "Вяленое мясо, руккола, пармезан, черри, оливковое масло", price: 1100 },
+      { id: 9, cat: "pizza", name: "Аличе", desc: "Розовые помидоры, оливковое масло, орегано, анчоусы", price: 950 },
+      { id: 10, cat: "pizza", name: "Пера (Груша)", desc: "Груша, горгонзола, грецкие орехи, пармезан, мёд", price: 1100 },
+
+      // Coffee & Tea
+      { id: 11, cat: "coffee", name: "Эспрессо", desc: "Классический крепкий эспрессо", price: 140 },
+      { id: 12, cat: "coffee", name: "Американо", desc: "Кофе на основе эспрессо с горячей водой", price: 180 },
+      { id: 13, cat: "coffee", name: "Капучино", desc: "Нежный кофе с плотной молочной пенкой", price: 210 },
+      { id: 14, cat: "coffee", name: "Латте", desc: "Мягкий кофейно-молочный напиток", price: 210 },
+      { id: 15, cat: "coffee", name: "Флэт уайт", desc: "Двойной эспрессо и бархатистое молоко", price: 220 },
+      { id: 16, cat: "coffee", name: "Раф", desc: "Сливочный кофе с нежной текстурой", price: 350 },
+      { id: 17, cat: "coffee", name: "Мокка", desc: "Кофе с шоколадными нотками", price: 310 },
+      { id: 18, cat: "coffee", name: "Аффогато", desc: "Эспрессо с мороженым", price: 320 },
+      { id: 19, cat: "coffee", name: "Айс американо / Айс капучино / Айс латте", desc: "Освежающий холодный кофе со льдом", price: 250 },
+      { id: 20, cat: "coffee", name: "Бамбл coffee / Милкшейк", desc: "Холодный кофейный микс или молочный коктейль", price: 320 },
+      { id: 21, cat: "coffee", name: "Чай (ягодный / цитрусовый / облепиховый / персик-манго)", desc: "Ароматный горячий чай на выбор", price: 270 },
+
+      // Salads & Panini
+      { id: 22, cat: "food", name: "Салат Капрезе", desc: "Моцарелла в рассоле, помидоры, соус базилик, оливковое масло, орегано", price: 750 },
+      { id: 23, cat: "food", name: "Салат Греческий", desc: "Помидоры, сыр фета, маслины, сладкий перец, свежие огурцы, красный лук, оливковое масло", price: 750 },
+      { id: 24, cat: "food", name: "Салат Тунец", desc: "Айсберг, тунец, кукуруза, оливковое масло, оливки, черри", price: 750 },
+      { id: 25, cat: "food", name: "Карпаччо", desc: "Вяленое мясо, руккола, пармезан, вяленые помидоры, кунжутный соус, сыр Grana Padano", price: 850 },
+      { id: 26, cat: "food", name: "Панини Caprese / Vitello / Tonno", desc: "Хрустящий итальянский панини с начинкой на выбор", price: 500 },
+
+      // Desserts & Drinks
+      { id: 27, cat: "desserts", name: "Тирамису", desc: "Классический итальянский десерт", price: 450 },
+      { id: 28, cat: "desserts", name: "Сан Себастьян", desc: "Нежный чизкейк в стиле Сан-Себастьян", price: 450 },
+      { id: 29, cat: "desserts", name: "Морковный пирог", desc: "Домашний пряный пирог", price: 250 },
+      { id: 30, cat: "desserts", name: "Печенье cookie / Брауни", desc: "Свежая выпечка к кофе", price: 160 },
+      { id: 31, cat: "desserts", name: "Лимонад (ягода, яблоко/киви, персик/манго)", desc: "Освежающий домашний лимонад", price: 280 }
+    ];
+
+    let activeCat = "all";
+    let cart = {}; // { id: qty }
+
+    function renderMenu() {
+      const grid = document.getElementById("menu-grid");
+      const list = activeCat === "all" ? menuItems : menuItems.filter(m => m.cat === activeCat);
+
+      grid.innerHTML = list.map(item => {
+        const qty = cart[item.id] || 0;
+        return `
+          <div class="bg-white border border-stonewarm p-4 sm:p-5 flex items-start justify-between gap-4">
+            <div class="min-w-0">
+              <div class="flex items-baseline gap-2.5 flex-wrap">
+                <h3 class="font-editorial text-xl sm:text-2xl text-espresso font-semibold">${item.name}</h3>
+                <span class="text-sm font-bold text-terracotta">${item.price} сом</span>
+              </div>
+              <p class="text-xs text-ink/70 font-light mt-1 leading-relaxed">${item.desc}</p>
+            </div>
+
+            <div class="shrink-0 flex items-center gap-1.5 pt-1">
+              ${qty > 0 ? `
+                <button type="button" onclick="changeQty(${item.id}, -1)" class="w-8 h-8 bg-cream border border-stonewarm text-espresso font-bold">−</button>
+                <span class="w-6 text-center text-xs font-bold">${qty}</span>
+                <button type="button" onclick="changeQty(${item.id}, 1)" class="w-8 h-8 bg-espresso text-cream font-bold">+</button>
+              ` : `
+                <button type="button" onclick="changeQty(${item.id}, 1)" class="px-3.5 py-2 bg-cream hover:bg-espresso hover:text-cream border border-stonewarm text-espresso text-xs font-semibold transition">
+                  + Добавить
+                </button>
+              `}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function changeQty(id, delta) {
+      const next = (cart[id] || 0) + delta;
+      if (next <= 0) {
+        delete cart[id];
+      } else {
+        cart[id] = next;
+      }
+      renderMenu();
+      renderCart();
+    }
+
+    function renderCart() {
+      const entries = Object.entries(cart).map(([id, qty]) => {
+        const item = menuItems.find(m => m.id === Number(id));
+        return { ...item, qty, sum: item.price * qty };
+      });
+
+      const totalCount = entries.reduce((acc, e) => acc + e.qty, 0);
+      const totalSum = entries.reduce((acc, e) => acc + e.sum, 0);
+
+      document.getElementById("top-cart-count").textContent = totalCount;
+      document.getElementById("bar-count").textContent = totalCount;
+      document.getElementById("bar-total").textContent = `${totalSum.toLocaleString()} сом`;
+      document.getElementById("cart-total").textContent = `${totalSum.toLocaleString()} сом`;
+
+      const container = document.getElementById("cart-items");
+      if (entries.length === 0) {
+        container.innerHTML = `<div class="text-ink/60 italic py-3">Пока ничего не выбрано — добавьте позиции из меню выше.</div>`;
+        return;
+      }
+
+      container.innerHTML = entries.map(e => `
+        <div class="flex items-center justify-between bg-white px-3 py-2 border border-stonewarm">
+          <div>
+            <span class="font-semibold text-espresso">${e.name}</span>
+            <span class="text-ink/65"> × ${e.qty}</span>
+          </div>
+          <span class="font-bold text-terracotta">${e.sum.toLocaleString()} сом</span>
+        </div>
+      `).join("");
+    }
+
+    function sendOrderWhatsApp() {
+      const entries = Object.entries(cart).map(([id, qty]) => {
+        const item = menuItems.find(m => m.id === Number(id));
+        return `• ${item.name} × ${qty} — ${(item.price * qty).toLocaleString()} сом`;
+      });
+
+      const name = document.getElementById("order-name").value.trim() || "Гость";
+      const orderType = document.getElementById("order-type").value;
+      const totalSum = Object.entries(cart).reduce((acc, [id, qty]) => {
+        const item = menuItems.find(m => m.id === Number(id));
+        return acc + item.price * qty;
+      }, 0);
+
+      let msg = `Здравствуйте, MARCO (@marco____coffee)! Хочу сделать заказ:\n\nИмя: ${name}\nФормат: ${orderType}\n`;
+      if (entries.length > 0) {
+        msg += `\nПозиции:\n${entries.join("\n")}\n\nПримерная сумма: ${totalSum.toLocaleString()} сом`;
+      } else {
+        msg += `\nПодскажите, пожалуйста, актуальное меню и наличие позиций.`;
+      }
+
+      window.open(`https://wa.me/${MARCO_WA}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    document.querySelectorAll(".m-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".m-tab").forEach(t => {
+          t.classList.remove("bg-terracotta", "text-white", "font-semibold");
+          t.classList.add("bg-cream", "text-ink", "border", "border-stonewarm");
+        });
+        tab.classList.remove("bg-cream", "text-ink", "border", "border-stonewarm");
+        tab.classList.add("bg-terracotta", "text-white", "font-semibold");
+        activeCat = tab.dataset.cat;
+        renderMenu();
+      });
+    });
+
+    renderMenu();
+    renderCart();
+  </script>
+</body>
+</html>
